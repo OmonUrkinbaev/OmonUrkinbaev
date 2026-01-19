@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Omon 👋
 
-<!--
-**OmonUrkinbaev/OmonUrkinbaev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Automation Engineer / Software Engineer with a strong focus on building reliable and maintainable test automation.
 
-Here are some ideas to get you started:
+### 🔍 What I do
+- API test automation with Playwright (auth, protected endpoints, negative scenarios)
+- Mobile QA automation for React Native (Expo) apps using Jest and React Native Testing Library
+- Web E2E automation with Playwright
+- CI pipelines with GitHub Actions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+- **Testing:** Playwright, Jest, React Native Testing Library
+- **Automation:** API, Mobile, Web
+- **Languages:** TypeScript, JavaScript
+- **CI/CD:** GitHub Actions
+
+### 📌 Featured Projects
+- **API QA Automation (Playwright)** – token-based auth, data-driven tests, CI
+- **Little Lemon (React Native QA)** – component testing, mocked SQLite, onboarding flows
+- **Web E2E Automation** – Playwright with POM and CI
+
+### 🌍 Location
+Canada 🇨🇦 | Open to QA Automation / Junior–Mid roles
